@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "866469824502",
+    "project_id": "zenverse-babb3",
+    "storage_bucket": "zenverse-babb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866469824502:android:38c9a035ea69ce6a6469d7",
+        "android_client_info": {
+          "package_name": "com.example.zenverse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdhT0YkIOCA-Z1ZTblSZXYcZ9bfbxhlsQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
